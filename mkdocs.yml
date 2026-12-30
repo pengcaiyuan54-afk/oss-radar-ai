@@ -51,6 +51,11 @@ markdown_extensions:
 nav:
   - Home: index.md
   - Categories: categories/index.md
+  - Cyber girlfriends:
+      - Characters: characters/index.md
+      - Mira: characters/mira-cyber-girlfriend.md
+      - Aoi: characters/aoi-cyber-girlfriend.md
+      - Selene: characters/selene-cyber-girlfriend.md
   - Past weeks: archive.md
   - Trends: trends.md
   - Hall of fame: hall-of-fame.md
