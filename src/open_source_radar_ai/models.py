@@ -67,5 +67,28 @@ class RepoAnalysis:
     category: str
 
 
-__all__ = ["Repository", "RepoAnalysis", "CATEGORIES"]
+@dataclass(frozen=True)
+class CharacterProfile:
+    """A complete character profile for Markdown generation."""
+
+    name: str
+    role: str
+    age: int | None = None
+    gender: str | None = None
+    origin: str | None = None
+    appearance: str = ""
+    personality: tuple[str, ...] = ()
+    goals: tuple[str, ...] = ()
+    strengths: tuple[str, ...] = ()
+    weaknesses: tuple[str, ...] = ()
+    skills: tuple[str, ...] = ()
+    relationships: tuple[str, ...] = ()
+    backstory: str = ""
+    motivation: str = ""
+    inner_conflict: str = ""
+    quote: str = ""
+    tags: tuple[str, ...] = ()
+
+
+__all__ = ["Repository", "RepoAnalysis", "CharacterProfile", "CATEGORIES"]
 

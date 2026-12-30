@@ -18,6 +18,7 @@ dev = ["pytest"]
 radar-fetch = "open_source_radar_ai.cli:main_fetch"
 radar-run = "open_source_radar_ai.cli:main_run"
 radar-backfill = "open_source_radar_ai.cli:main_backfill"
+radar-character = "open_source_radar_ai.cli:main_character"
 
 [build-system]
 requires = ["setuptools"]
